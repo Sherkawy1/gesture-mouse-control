@@ -12,7 +12,7 @@ A computer vision-based virtual mouse control system using \*\*MediaPipe Hands\*
 
 \- \*\*Pinch Gestures\*\*: 
 
-&#x20; - \*\*Thumb + Index Pinch\*\*: Left click and drag-and-drop.
+&#x20; - \*\*Thumb + Index Pinch\*\*: Left click
 
 &#x20; - \*\*Index + Middle Pinch\*\*: Right click.
 
