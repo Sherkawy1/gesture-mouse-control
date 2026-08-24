@@ -90,3 +90,6 @@ python "Gesture mouse.py"
 
 
 
+## 🎬 Project Demo
+
+You can watch the full demonstration video on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7497021431457808385/).
